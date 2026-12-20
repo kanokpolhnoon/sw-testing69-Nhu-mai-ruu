@@ -8,22 +8,19 @@ Microsoft ระบบล่มทั่วโลก(Global Outage) ในวั
 - วันพฤหัสบดี 12 พฤจิกายน 2569 ช่วงบ่าย(เวลาตะวันออกสหรัฐ)
 - เวลาเดียวกัยตรงนี้ตรงกับเวลาไทย 13 พฤศจิกายน 2569 ช่วงเช้า
 - แหล่งอ้างอิง Yahoo Finance(2026),BTimes(2026)
-
+  
 ## 2 ผลกระทบ
-
 - Microsoft365 : เผชิญกับปัญหาการการใช้งานระบบอีเมลบนเครือข่ายของ Microsoft และบริการบางส่วนของ Microsoft365 ก็ได้รับผลกระทบ
 - ผู้เดือนร้อน : สถาบันการเงิน โรงพยาบาล บริษัทเอกชน และอื่นๆ 
 - ความเสียหายเป็นเงิน : บริษัทของคุณจ่ายเงินสําหรับ Microsoft 365 อาจเป็นหนี้เงิน Microsoft สัญญาว่าสถานะการออนไลน์ 99.9% การหยุดทํางานประมาณ 43 นาทีต่อเดือน พร้อมเครดิต 25% ถึง 100% ของค่าธรรมเนียมรายเดือนเมื่อไม่เพียงพอ
 - ตัวอย่างที่ได้รับผลกระทบ : บริษัทหลักทรัพย์ บริษัทประกันชีวิต และกองทุนรวมในไต้หวันได้รับผลกระทบต้องหันกลับมาใช้เครื่องแฟกซ์ Fax เพื่อส่งเอกสารยืนยันการซื้อขายแทนอีเมล
 - แหล่งอ้างอิง Yahoo Finance(2026),BTimes(2026),Natiot(2026)
-
+  
 ## 3 Error, Defect และ Failure
 
 - **Error:** ทีมพัฒนามีช่องว่างในการทดสอบ เนื่องจากสภาพแวดล้อมที่ใช้ทดสอบไม่ครอบคลุมรูปแบบ Traffic และฮาร์ดแวร์ที่ใช้งานจริง
 - **Defect:** มีข้อบกพร่องในกระบวนการจัดการการเชื่อมต่อภายใน Windows Server ทำให้เกิดการรอใช้ทรัพยากรร่วมกัน จน CPU และ Memory ทำงานหนักเกินไป
 - **Failure:** เซิร์ฟเวอร์ไม่ตอบสนอง ส่งผลให้ผู้ใช้งานไม่สามารถเข้าถึง Outlook และบริการ Microsoft 365 ที่เกี่ยวข้องได้
-
-
 ## 4 หลุดจากขั้นไหนของ V-Model
 - High Level Design (ฝั่งซ้าย) การออกแบบระบบจัดการเครือข่ายและกระจายภาระงานไม่สามารถจำกัดความเสียหายได้อย่างมีประสิทธิภาพ เมื่อเซิร์ฟเวอร์บางส่วนหยุดทำงาน ภาระงานจึงถูกส่งไปยังเซิร์ฟเวอร์ที่เหลือ ทำให้เกิดความล้มเหลวต่อเนื่อง (Cascading Failure) จนส่งผลกระทบต่อบริการ Outlook และ Microsoft 365 ในหลายภูมิภาคทั่วโลก
 - System Testing (ฝั่งขวา) การทดสอบประสิทธิภาพและการรองรับภาระงาน (Load Testing) ไม่ครอบคลุมสภาพแวดล้อมการใช้งานจริง โดยเฉพาะกรณีที่มีปริมาณการใช้งานสูงร่วมกับการสลับไปใช้ระบบสำรองและจำนวนเซิร์ฟเวอร์ที่พร้อมให้บริการลดลง ทำให้ไม่สามารถตรวจพบข้อบกพร่องที่แฝงอยู่ก่อนนำระบบไปใช้งานจริง
@@ -32,7 +29,6 @@ Microsoft ระบบล่มทั่วโลก(Global Outage) ในวั
 ## 5 การทดสอบระดับใดควรจับได้
 
 System Testing (การทดสอบระบบ)
-
 - ควรตรวจพบปัญหาในขั้นตอน System Testing เพราะเป็นการทดสอบระบบโดยรวมก่อนนำไปใช้งานจริง เพื่อดูว่าระบบสามารถรองรับผู้ใช้งานจำนวนมากและทำงานได้อย่างปกติหรือไม่
 
 วิธีการทดสอบ
@@ -49,6 +45,23 @@ System Testing (การทดสอบระบบ)
 
 ## แหล่งอ้างอิง
 
+- Reuters. (2026, November 12). *Microsoft 365, Outlook down for thousands of US users, Downdetector shows.*  
+https://www.reuters.com/technology/microsoft-365-outlook-down-thousands-us-users-downdetector-shows-2026-11-12/
+
+- Yahoo Finance. (2026, November 12). *Global outage hits Microsoft Outlook.*  
+https://uk.finance.yahoo.com/news/global-outage-hits-microsoft-outlook-020022976.html
+
+- BleepingComputer. (2026, November 12). *Massive Microsoft 365 outage disrupts Outlook, Teams, Copilot worldwide.*  
+https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/
+
+- Reuters. (2026, November 13). *Faxes, phones and Bluetooth: Microsoft outage forces businesses to find fixes.*  
+https://www.reuters.com/business/finance/faxes-phones-bluetooth-microsoft-outage-forces-businesses-find-fixes-2026-11-13/
+
+- Microsoft. (2026). *Service Level Agreements (SLA) for Online Services.*  
+https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services
+
+- The Nation Thailand. (2026, November 13). *Microsoft outage disrupts Outlook and KTB-SET email services.*  
+https://www.nationthailand.com/news/world/40073461
 
 
 ## การใช้ AI
