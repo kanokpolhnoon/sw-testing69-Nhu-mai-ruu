@@ -27,9 +27,42 @@ Microsoft ระบบล่มทั่วโลก(Global Outage) ในวั
 เหตุผลที่ไม่เลือกขั้น Business Requirement คือ ความต้องการเพิ่มขีดความสามารถในการรองรับปริมาณการใช้งานของเครือข่ายมีความเหมาะสมอยู่แล้ว แต่ปัญหาเกิดจากการออกแบบระบบและการทดสอบที่ไม่ครอบคลุมสถานการณ์จริง
 
 ## 5 การทดสอบระดับใดควรจับได้
+System Testing (การทดสอบระบบ)
+- ควรตรวจพบปัญหาในขั้นตอน System Testing เพราะเป็นการทดสอบระบบโดยรวมก่อนนำไปใช้งานจริง เพื่อดูว่าระบบสามารถรองรับผู้ใช้งานจำนวนมากและทำงานได้อย่างปกติหรือไม่
+
+วิธีการทดสอบ
+
+- Load Testing: ทดสอบให้มีผู้ใช้งานจำนวนมากเข้าใช้งานพร้อมกัน เพื่อดูว่าระบบรองรับได้หรือไม่
+
+- Stress Testing: ทดสอบโดยเพิ่มจำนวนผู้ใช้งานให้มากกว่าปกติ เพื่อดูว่าระบบจะรับภาระได้แค่ไหน
+
+- Failover Testing: ทดสอบกรณีเซิร์ฟเวอร์บางส่วนล่ม เพื่อดูว่าระบบสำรองสามารถทำงานแทนได้หรือไม่
+
+- Performance Testing: ทดสอบความเร็วและประสิทธิภาพของระบบขณะมีผู้ใช้งานจำนวนมาก
+
+สรุป: - เหตุการณ์นี้ควรตรวจพบได้จากการทำ System Testing โดยเฉพาะการทดสอบ Load Testing และ Failover Testing เพื่อให้มั่นใจว่าระบบรองรับผู้ใช้งานจำนวนมากได้ และไม่ล่มตามกันเมื่อเซิร์ฟเวอร์บางส่วนมีปัญหา
 
 ## แหล่งอ้างอิง
+- Reuters. (2026, November 12). *Microsoft 365, Outlook down for thousands of US users, Downdetector shows.*  
+https://www.reuters.com/technology/microsoft-365-outlook-down-thousands-us-users-downdetector-shows-2026-11-12/
+
+- Yahoo Finance. (2026, November 12). *Global outage hits Microsoft Outlook.*  
+https://uk.finance.yahoo.com/news/global-outage-hits-microsoft-outlook-020022976.html
+
+- BleepingComputer. (2026, November 12). *Massive Microsoft 365 outage disrupts Outlook, Teams, Copilot worldwide.*  
+https://www.bleepingcomputer.com/news/microsoft/massive-microsoft-365-outage-disrupts-outlook-teams-copilot-worldwide/
+
+- Reuters. (2026, November 13). *Faxes, phones and Bluetooth: Microsoft outage forces businesses to find fixes.*  
+https://www.reuters.com/business/finance/faxes-phones-bluetooth-microsoft-outage-forces-businesses-find-fixes-2026-11-13/
+
+- Microsoft. (2026). *Service Level Agreements (SLA) for Online Services.*  
+https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-Online-Services
+
+- The Nation Thailand. (2026, November 13). *Microsoft outage disrupts Outlook and KTB-SET email services.*  
+https://www.nationthailand.com/news/world/40073461
 
 ## การใช้ AI
+- กลุ่มใช้ AI ช่วย 2 เรื่อง คือค้นหาข้อมูลเกี่ยวกับเหตุการณ์ Microsoft 365 ล่มทั่วโลก และอธิบายคำว่า Error, Defect และ Failure รวมถึงการทดสอบใน V-Model เป็นภาษาไทย จากนั้นสมาชิกในกลุ่มนำข้อมูลไปตรวจสอบกับแหล่งอ้างอิงด้วยตนเอง ส่วนการวิเคราะห์ในหัวข้อ 3 ถึง 5 เป็นความเห็นของกลุ่ม
+
 
 
