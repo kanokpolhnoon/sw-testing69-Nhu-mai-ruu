@@ -63,6 +63,11 @@ https://www.microsoft.com/licensing/docs/view/Service-Level-Agreements-SLA-for-O
 - The Nation Thailand. (2026, November 13). *Microsoft outage disrupts Outlook and KTB-SET email services.*  
 https://www.nationthailand.com/news/world/40073461
 
+- BTimes(2026).
+https://btimes.biz/whatsup/เครือข่ายระบบไมโครซอฟท/?fbclid=IwY2xjawWSZCdleHRuA2FlbQIxMABwZG9mAWJyaWQRMWpJaXgxcUMxZUdhUHVJdXVzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf5BxdFJ3sa4hA4vIg3psTYf60m5XdON65GXa34PAetXtgRwhxd3prIVhnzoU_aem_Qudnl4Vbi3mf8nRiHCYNPg#google_vignette
+
+-Natiot(2026).
+https://www.nationtv.tv/news/foreign/378986147
 ## การใช้ AI
 - กลุ่มใช้ AI ช่วย 2 เรื่อง คือค้นหาข้อมูลเกี่ยวกับเหตุการณ์ Microsoft 365 ล่มทั่วโลก และอธิบายคำว่า Error, Defect และ Failure รวมถึงการทดสอบใน V-Model เป็นภาษาไทย จากนั้นสมาชิกในกลุ่มนำข้อมูลไปตรวจสอบกับแหล่งอ้างอิงด้วยตนเอง ส่วนการวิเคราะห์ในหัวข้อ 3 ถึง 5 เป็นความเห็นของกลุ่ม
 
