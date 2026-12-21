@@ -71,7 +71,7 @@ https://btimes.biz/whatsup/เครือข่ายระบบไมโค�
 https://www.nationtv.tv/news/foreign/378986147
 
 - J. Blikre, “Microsoft says AI didn’t break Outlook — its own network upgrade did,” Yahoo Finance, Nov. 14, 2026. 
-(https://finance.yahoo.com/markets/article/microsoft-says-ai-didnt-break-outlook--its-own-network-upgrade-did-133858185.html). 
+https://finance.yahoo.com/markets/article/microsoft-says-ai-didnt-break-outlook--its-own-network-upgrade-did-133858185.html. 
 
 - Microsoft Corporation, “Post Incident Report for Microsoft 365,” Incident ID: EX1550543/MO1550821, Nov. 20, 2026. 
 [https://tianyin.github.io/misc/pir_microsoft_365_11-12-2026.pdf].
