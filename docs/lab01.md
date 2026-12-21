@@ -72,7 +72,7 @@ https://www.nationtv.tv/news/foreign/378986147
 
 - J. Blikre, “Microsoft says AI didn’t break Outlook — its own network upgrade did,” Yahoo Finance, Nov. 14, 2026. [Online]. Available: อ่านข่าวต้นฉบับ
 
- -Microsoft Corporation, “Post Incident Report for Microsoft 365,” Incident ID: EX1550543/MO1550821, Nov. 20, 2026. [Online]. Available: อ่านรายงานฉบับเต็ม (PDF)
+ - Microsoft Corporation, “Post Incident Report for Microsoft 365,” Incident ID: EX1550543/MO1550821, Nov. 20, 2026. [Online]. Available: อ่านรายงานฉบับเต็ม (PDF)
 ## การใช้ AI
 - กลุ่มใช้ AI ช่วย 2 เรื่อง คือค้นหาข้อมูลเกี่ยวกับเหตุการณ์ Microsoft 365 ล่มทั่วโลก และอธิบายคำว่า Error, Defect และ Failure รวมถึงการทดสอบใน V-Model เป็นภาษาไทย จากนั้นสมาชิกในกลุ่มนำข้อมูลไปตรวจสอบกับแหล่งอ้างอิงด้วยตนเอง ส่วนการวิเคราะห์ในหัวข้อ 3 ถึง 5 เป็นความเห็นของกลุ่ม
 - ผู้จัดทำใช้ ChatGPT (OpenAI) เป็นเครื่องมือช่วยศึกษาข่าวและค้นหาเอกสารอ้างอิงเพิ่มเติม วิเคราะห์สาเหตุของข้อบกพร่องโดยเชื่อมโยงกับขั้นตอนของ V-Model รวมถึงช่วยเรียบเรียงคำตอบให้มีความชัดเจน
